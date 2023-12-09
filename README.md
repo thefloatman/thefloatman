@@ -5,7 +5,7 @@ Hi there I'm **thefloatman**. I'm a self-taught full stack developer👨‍💻,
 - I love to code 💻
 - I like to learn & discuss about nuclear physics, quantum physics, computer science, machine learning and artificial intelligence ⚛️
 
-Checkout my personal [website](https://floatman.netlify.app/)
+Checkout my personal [website](https://thefloatman.com/)
 
 and also check my boilerplates and awesome resources
 
