@@ -1,9 +1,14 @@
 ![Floatman](floatman.png)
 
-Hi there I'm **thefloatman**. I'm a self-taught full stack developer👨‍💻, and also a nuclear engineering graduate ☢️
+Hi there I'm **thefloatman**. I'm a self-taught software engineer👨‍💻, and also a nuclear engineering graduate ☢️
 
 - I love to code 💻
-- I like to learn & discuss about nuclear physics, quantum physics, computer science, machine learning and artificial intelligence ⚛️
+- I like to learn & discuss about
+  - nuclear physics,
+  - quantum physics,
+  - computer science,
+  - machine learning
+  - and artificial intelligence ⚛️
 
 Checkout my personal [website](https://thefloatman.com/)
 
